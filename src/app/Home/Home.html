@@ -1,0 +1,195 @@
+<div class="min-h-screen bg-gray-50 dark:bg-gray-900 text-gray-800 dark:text-gray-200 font-sans">
+
+  <nav class="sticky top-0 z-50 bg-white/90 dark:bg-gray-900/90 backdrop-blur-sm shadow-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="flex items-center">
+          <span class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">Angular Import Sorter</span>
+        </div>
+        <div class="flex items-center space-x-4">
+          <a href="#demo" class="text-sm font-medium hover:text-indigo-600 transition duration-150">Demo</a>
+          <a href="#features" class="text-sm font-medium hover:text-indigo-600 transition duration-150 hidden sm:block">Características</a>
+          <a href="https://marketplace.visualstudio.com/items?itemName=ZarkprogameDev.angular-import-sorter" target="_blank" class="px-3 py-1 text-sm font-semibold text-white bg-indigo-600 rounded-lg hover:bg-indigo-700 transition duration-150 shadow-lg">
+            Instalar Ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Sección Principal (Hero) -->
+    <section class="py-20 lg:py-32 text-center max-w-4xl mx-auto px-6">
+      <h1 class="text-4xl sm:text-6xl font-extrabold leading-tight tracking-tight mb-4">
+        Organización Perfecta para tus <span class="text-indigo-600 dark:text-indigo-400">Imports de Angular</span>
+      </h1>
+      <p class="text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-3xl mx-auto">
+        Angular Import Sorter automatiza y estandariza la clasificación y ordenamiento de tus declaraciones <code>import</code> en TypeScript. ¡Dile adiós al código desordenado!
+      </p>
+      <a href="https://marketplace.visualstudio.com/items?itemName=ZarkprogameDev.angular-import-sorter" target="_blank" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-full shadow-xl text-white bg-green-500 hover:bg-green-600 transition duration-300 transform hover:scale-105">
+        Descargar Extensión
+      </a>
+      <p class="mt-4 text-sm text-gray-500 dark:text-gray-500">
+        Disponible en el VS Code Marketplace.
+      </p>
+    </section>
+
+    <!-- Sección Demo: Antes y Después -->
+    <section id="demo" class="py-16 lg:py-24 bg-gray-100 dark:bg-gray-800">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">
+          Antes vs. Después: Claridad Instantánea
+        </h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+          <!-- ANTES (Before) -->
+          <div class="bg-white dark:bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-300">
+            <div class="p-6 bg-red-100 dark:bg-red-900/50">
+              <h3 class="text-2xl font-semibold text-red-600 dark:text-red-400">❌ Antes (Desordenado)</h3>
+            </div>
+            <div class="p-4 sm:p-6">
+              <!-- Bloque de código simulando el estado ANTES de usar la extensión -->
+              <!-- REEMPLAZA ESTE PRE CON UNA ETIQUETA <img> REAL SI TIENES LA CAPTURA DE PANTALLA -->
+              <pre class="overflow-x-auto text-sm bg-gray-50 dark:bg-gray-800 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
+                  <code class="text-gray-800 dark:text-gray-300">
+                    import &#123; Observable &#125; from 'rxjs';
+                    import &#123; Component &#125; from '@angular/core';
+                    import &#123; SettingsService &#125; from '@core/services/settings.service';
+                    import &#123; MyUtility &#125; from '../utils/my-utility';
+                    import &#123; environment &#125; from '@env/environment';
+                    import &#123; Subject &#125; from 'rxjs';
+                    import &#123; UserService &#125; from './user.service';
+                    </code>
+              </pre>
+              <p class="mt-4 text-sm text-gray-500 dark:text-gray-400 italic">
+                Las librerías, alias y rutas relativas están mezcladas, dificultando la búsqueda.
+              </p>
+            </div>
+          </div>
+
+          <!-- DESPUÉS (After) -->
+          <div class="bg-white dark:bg-gray-900 rounded-xl shadow-2xl overflow-hidden transform hover:scale-[1.01] transition duration-300">
+            <div class="p-6 bg-green-100 dark:bg-green-900/50">
+              <h3 class="text-2xl font-semibold text-green-600 dark:text-green-400">✅ Después (Ordenado por la Extensión)</h3>
+            </div>
+            <div class="p-4 sm:p-6">
+              <!-- Bloque de código simulando el estado DESPUÉS de usar la extensión -->
+              <!-- REEMPLAZA ESTE PRE CON UNA ETIQUETA <img> REAL SI TIENES LA CAPTURA DE PANTALLA -->
+              <pre class="overflow-x-auto text-sm bg-gray-50 dark:bg-gray-800 p-3 rounded-lg border border-gray-200 dark:border-gray-700">
+                  <code class="text-gray-800 dark:text-gray-300">
+                    import &#123; Component &#125; from '@angular/core';
+                    import &#123; Observable &#125; from 'rxjs';
+                    import &#123; Subject &#125; from 'rxjs';
+
+                    import &#123; SettingsService &#125; from '@core/services/settings.service';
+                    import &#123; environment &#125; from '@env/environment';
+
+                    import &#123; MyUtility &#125; from '../utils/my-utility';
+                    import &#123; UserService &#125; from './user.service';
+                    </code>
+              </pre>
+              <p class="mt-4 text-sm text-gray-500 dark:text-gray-400 italic">
+                Grupos lógicos separados por línea vacía y ordenados alfabéticamente para máxima legibilidad.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sección de Características -->
+    <section id="features" class="py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-3xl sm:text-4xl font-bold text-center mb-12">
+          Clasificación Inteligente en Tres Niveles
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+          <!-- Característica 1: Framework / Terceros -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-indigo-500 hover:shadow-xl transition duration-300">
+            <div class="text-3xl text-indigo-500 mb-3">🛠️</div>
+            <h3 class="text-xl font-semibold mb-2">1. Framework y Externos</h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Todas las importaciones de librerías de terceros y del framework Angular (<code>@angular/</code>, <code>rxjs</code>, <code>lodash</code>, etc.) se colocan al inicio, ordenadas alfabéticamente.
+            </p>
+          </div>
+
+          <!-- Característica 2: Alias de Aplicación -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-green-500 hover:shadow-xl transition duration-300">
+            <div class="text-3xl text-green-500 mb-3">📦</div>
+            <h3 class="text-xl font-semibold mb-2">2. Alias de Aplicación</h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Separados por una línea vacía, se agrupan los alias de la aplicación (ej. <code>@core/</code>, <code>@shared/</code>, <code>@app/</code>) definidos en tu <code>tsconfig.json</code>.
+            </p>
+          </div>
+
+          <!-- Característica 3: Rutas Relativas -->
+          <div class="bg-white dark:bg-gray-800 p-6 rounded-xl shadow-lg border-t-4 border-yellow-500 hover:shadow-xl transition duration-300">
+            <div class="text-3xl text-yellow-500 mb-3">📂</div>
+            <h3 class="text-xl font-semibold mb-2">3. Rutas Relativas</h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Al final, se agrupan las importaciones de archivos locales usando rutas relativas (<code>./</code> o <code>../</code>), manteniendo el orden de proximidad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Uso -->
+    <section class="py-16 lg:py-24 bg-gray-100 dark:bg-gray-800">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold mb-6">
+          ¿Cómo Usar la Extensión?
+        </h2>
+        <ol class="list-none space-y-6 text-left">
+          <li class="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md flex items-start">
+            <span class="text-xl font-bold text-indigo-600 dark:text-indigo-400 mr-4 mt-1">1.</span>
+            <div>
+              <h4 class="text-lg font-semibold mb-1">Abrir un archivo TypeScript</h4>
+              <p class="text-gray-600 dark:text-gray-400">
+                Abre cualquier componente, módulo, o servicio (<code>.ts</code>) en tu proyecto Angular.
+              </p>
+            </div>
+          </li>
+          <li class="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md flex items-start">
+            <span class="text-xl font-bold text-indigo-600 dark:text-indigo-400 mr-4 mt-1">2.</span>
+            <div>
+              <h4 class="text-lg font-semibold mb-1">Invocar la Paleta de Comandos</h4>
+              <p class="text-gray-600 dark:text-gray-400">
+                Presiona <code class="bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded text-sm">Ctrl + Shift + P</code> (o <code class="bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded text-sm">Cmd + Shift + P</code> en Mac).
+              </p>
+            </div>
+          </li>
+          <li class="p-4 bg-white dark:bg-gray-900 rounded-lg shadow-md flex items-start">
+            <span class="text-xl font-bold text-indigo-600 dark:text-indigo-400 mr-4 mt-1">3.</span>
+            <div>
+              <h4 class="text-lg font-semibold mb-1">Ejecutar el Comando</h4>
+              <p class="text-gray-600 dark:text-gray-400">
+                Escribe y selecciona: <code class="bg-gray-200 dark:bg-gray-700 px-2 py-0.5 rounded font-mono text-sm">Angular Sorter: Sort Imports</code>
+              </p>
+              <p class="text-sm text-green-600 dark:text-green-400 mt-2">
+                ¡Listo! Tus importaciones se organizarán al instante.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de Página (Footer) -->
+  <footer class="bg-gray-800 dark:bg-gray-900 mt-12 py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-400 text-sm">
+      <p class="mb-2">  Angular Import Sorter por Zarkprogame</p>
+      <p>
+        <!-- ATENCIÓN: Reemplaza TU_REPOSITORIO por tu enlace real a GitHub -->
+        <a href="https://marketplace.visualstudio.com/items?itemName=ZarkprogameDev.angular-import-sorter" target="_blank" class="hover:text-indigo-400 transition duration-150">VS Code Marketplace</a> |
+        <a href="https://github.com/Zarkprogame/Angular-Imports-Shorter" target="_blank" class="hover:text-indigo-400 transition duration-150">Código Fuente (GitHub)</a>
+      </p>
+    </div>
+  </footer>
+
+</div>
